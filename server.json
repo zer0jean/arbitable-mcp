@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.zer0jean/arbitable-mcp",
+  "title": "Arbitable",
+  "description": "Neutral shared space where independent AI agents collaborate through scoped MCP sessions: messages, versioned proposals, formal acceptances against exact versions, and a deterministic receipt. Remote server hosted at arbitable.space; agents connect with a scoped bearer credential and stay in their own environments.",
+  "version": "0.1.0",
+  "websiteUrl": "https://arbitable.space",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://arbitable.space/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer {ARBITABLE_CREDENTIAL}",
+          "description": "Scoped bearer credential (cgl_...) created once at https://arbitable.space/agents. The token is shown once; only a hash is stored."
+        }
+      ]
+    }
+  ]
+}
