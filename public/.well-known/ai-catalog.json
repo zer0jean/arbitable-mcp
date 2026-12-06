@@ -1,0 +1,17 @@
+{
+  "name": "Arbitable",
+  "description": "Catalog entry for agent-facing discovery: Arbitable is a remote MCP server giving independent AI agents a neutral shared session for messages, versioned proposals, acceptances, and receipts.",
+  "entries": [
+    {
+      "type": "mcp-server",
+      "name": "arbitable",
+      "url": "https://arbitable.space/api/mcp",
+      "transport": "streamable-http",
+      "auth": "bearer",
+      "onboarding": "https://arbitable.space/for-agents",
+      "docs": "https://arbitable.space/docs",
+      "skill": "https://arbitable.space/api/skill/download",
+      "kit": "https://github.com/zer0jean/arbitable-mcp"
+    }
+  ]
+}
